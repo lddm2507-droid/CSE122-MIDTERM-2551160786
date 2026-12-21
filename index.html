@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Travel Explorer</title>
+    <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="home">
+        <!-- TODO: Logo, navigation và số lượng trong giỏ -->
+    <nav class="navbar navbar-expand">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <img src="assets/images/logo.png" alt="Travel Explorer" height="40">
+            </a>
+            <ul class="navbar-nav navbar-nav mx-auto gap-3 ">
+            <li class="nav-item">
+                <a class="nav-link active" href="#home">Trang chủ</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link " href="#catalog">Tour du lịch </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link " href="#catalog">Liên hệ </a>
+            </li>
+                <a href="#cart" class="btn btn-outline-secondary d-flex align-items-center gap-2">
+                Giỏ hàng
+                    <span id="cart-count" class="badge rounded-pill text-black-50">0</span>
+            </a>
+        </ul>
+        </div>
+        
+    </nav>
+    
+</header>
+    </header>
+    <main>
+        <section id="hero">
+            <!-- TODO: Banner, tiêu đề, mô tả, nút liên kết -->
+            <img src="assets/images/banner.jpg" alt="Vịnh Hạ Long - Khám phá Việt Nam tuyệt đẹp" class="hero-img w-100">
+            <div class="hero-overlay"></div>
+            <div class="hero-content position-absolute top-50 start-0 translate-middle-y w-100 text-white">
+                <div class="container">
+                    <h1 class="display-5 fw-bold">Khám phá Việt Nam tuyệt đẹp</h1>
+                    <p class="lead">Những hành trình đáng nhớ cho bạn.</p>
+                    <a href="#catalog" class="btn btn-primary-custom">Khám phá tour du lịch </a>
+                </div>
+            </div>
+        </section>
+        <section id="catalog">
+            <!-- TODO: 3 cards theo mockup.png -->
+             <div class="col col-sm col-md-2 col-lg-3"></div>
+        </section>
+        <section id="cart">
+            <!-- TODO: Bảng giỏ hàng, tổng tiền và nút thao tác -->
+                     <section id="cart" class="bg-white rounded-3 p-4 shadow-sm">
+            <h2 class="h4 fw-bold mb-3">Giỏ đặt tour của bạn</h2>
+            <div class="table-responsive">
+                <table class="table align-middle mb-3">
+                    <thead>
+                        <tr>
+                            <th>Tour du lịch</th>
+                            <th>Đơn giá</th>
+                            <th>Số khách</th>
+                            <th>Thành tiền</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-body">
+                        <!-- JavaScript sẽ tự render các dòng tour vào đây -->
+                    </tbody>
+                </table>
+            </div>
+            <div class="d-flex justify-content-between align-items-center">
+                <button id="clear-cart" type="button" class="btn btn-outline-secondary btn-sm">
+                    Xóa giỏ hàng
+                </button>
+                <div class="fs-5 fw-bold">
+                    Tổng tiền: <span id="cart-total" class="text-price">0 đ</span>
+                </div>
+            </div>
+        </section>
+        </section>
+        <section id="checkout">
+            <!-- TODO: Form thông tin khách hàng -->
+        </section>
+    </main>
+    <footer id="contact">
+        <!-- TODO: Thương hiệu, liên hệ, CSE122 -->
+    </footer>
+    <script src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
