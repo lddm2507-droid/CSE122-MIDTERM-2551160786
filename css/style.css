@@ -1,1 +1,16 @@
 /* Bài thi CSE122: viết CSS tại đây. */
+.btn-primary-custom {
+    background-color: #b85305;
+    border-color: #b85305;
+    color: #fff;
+}
+
+.btn-primary-custom:hover {
+    background-color: #964304;
+    border-color: #964304;
+    color: #fff;
+}
+
+.text-price {
+    color: #b85305;
+}
